@@ -46,7 +46,7 @@ def fig_perf() -> None:
         ax.bar_label(b, fmt="%.3f", fontsize=7, padding=2)
     ax.set_xticks(x); ax.set_xticklabels(labels)
     ax.set_ylim(0, 1.08); ax.set_ylabel("score")
-    ax.set_title("Diary classifier: 35B vs 4B across key metrics")
+    ax.set_title("Diary classifier: model comparison (key metrics)")
     ax.legend(loc="lower right", fontsize=9)
     ax.grid(axis="y", alpha=0.25)
     fig.tight_layout(); fig.savefig(FIGS / "perf_comparison.png", dpi=150); plt.close(fig)
