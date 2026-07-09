@@ -1,0 +1,21 @@
+[project]
+name = "danbam-prototype"
+version = "0.1.0"
+description = "Diary-based adaptive PHQ-9 input prototype: LLM item detection (O/X/NA) on Modal + adaptive questioning + T-hat scoring"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.26",
+    "modal>=1.0",
+    "openai>=1.50",
+    "matplotlib>=3.11.0",
+]
+
+[tool.rye]
+managed = true
+virtual = true
+dev-dependencies = []
+
+[[tool.rye.sources]]
+name = "default"
+url = "https://pypi.org/simple/"

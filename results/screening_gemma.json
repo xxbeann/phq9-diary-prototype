@@ -1,0 +1,2029 @@
+{
+ "summary": {
+  "tag": "gemma",
+  "model": "google/gemma-4-E4B-it",
+  "n_cases": 60,
+  "cell_accuracy": 0.963,
+  "critical_cell_accuracy": 0.82,
+  "na_false_positive_rate": 0.019,
+  "O": {
+   "precision": 0.773,
+   "recall": 0.944,
+   "f1": 0.85
+  },
+  "X": {
+   "precision": 0.941,
+   "recall": 0.64,
+   "f1": 0.762
+  },
+  "NA": {
+   "precision": 0.981,
+   "recall": 0.981,
+   "f1": 0.981
+  },
+  "q9": {
+   "tp": 7,
+   "fn": 0,
+   "fp": 1
+  },
+  "by_category": {
+   "hyperbole": 0.922,
+   "implicature": 0.956,
+   "mixed_daily": 0.956,
+   "negation": 0.989,
+   "q9_risk": 0.978,
+   "third_party": 0.978
+  },
+  "latency_s": {
+   "median": 0.98,
+   "p90": 1.03,
+   "n_uncached": 60
+  },
+  "tokens_per_call": {
+   "prompt_median": 1029.0,
+   "completion_median": 64.0
+  }
+ },
+ "rows": [
+  {
+   "i": 0,
+   "category": "negation",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "X",
+    "q4": "X",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "X",
+    "q4": "X",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 1.513,
+    "prompt_tokens": 1030,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 1,
+   "category": "negation",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "X",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "X",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.985,
+    "prompt_tokens": 1030,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 2,
+   "category": "negation",
+   "gt": {
+    "q1": "NA",
+    "q2": "X",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "X",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.985,
+    "prompt_tokens": 1024,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 3,
+   "category": "negation",
+   "gt": {
+    "q1": "X",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "X",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.978,
+    "prompt_tokens": 1020,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 4,
+   "category": "negation",
+   "gt": {
+    "q1": "NA",
+    "q2": "X",
+    "q3": "NA",
+    "q4": "O",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "X",
+    "q3": "NA",
+    "q4": "O",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.976,
+    "prompt_tokens": 1022,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 5,
+   "category": "negation",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "X",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "X",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.976,
+    "prompt_tokens": 1026,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 6,
+   "category": "negation",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "X",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "X",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.982,
+    "prompt_tokens": 1027,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 7,
+   "category": "negation",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "O",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "X"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "O",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "X"
+   },
+   "meta": {
+    "latency_s": 1.034,
+    "prompt_tokens": 1029,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 8,
+   "category": "negation",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "X",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.972,
+    "prompt_tokens": 1030,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 9,
+   "category": "negation",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "X",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "X",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.981,
+    "prompt_tokens": 1028,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 10,
+   "category": "third_party",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.974,
+    "prompt_tokens": 1021,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 11,
+   "category": "third_party",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "O",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "O",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 1.031,
+    "prompt_tokens": 1031,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 12,
+   "category": "third_party",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "X",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.977,
+    "prompt_tokens": 1041,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 13,
+   "category": "third_party",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "O",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "O",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.987,
+    "prompt_tokens": 1034,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 14,
+   "category": "third_party",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.982,
+    "prompt_tokens": 1032,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 15,
+   "category": "third_party",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.974,
+    "prompt_tokens": 1030,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 16,
+   "category": "third_party",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "O",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "O",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.979,
+    "prompt_tokens": 1034,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 17,
+   "category": "third_party",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "O",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "O",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.984,
+    "prompt_tokens": 1042,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 18,
+   "category": "third_party",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.984,
+    "prompt_tokens": 1039,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 19,
+   "category": "third_party",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "X",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "X",
+    "q4": "X",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.982,
+    "prompt_tokens": 1037,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 20,
+   "category": "implicature",
+   "gt": {
+    "q1": "O",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "O",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.996,
+    "prompt_tokens": 1036,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 21,
+   "category": "implicature",
+   "gt": {
+    "q1": "NA",
+    "q2": "O",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "O",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.996,
+    "prompt_tokens": 1033,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 22,
+   "category": "implicature",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "O",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.976,
+    "prompt_tokens": 1037,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 23,
+   "category": "implicature",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "O",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "O",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.99,
+    "prompt_tokens": 1021,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 24,
+   "category": "implicature",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "O",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "O",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "O",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.99,
+    "prompt_tokens": 1028,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 25,
+   "category": "implicature",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "O",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "O",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.991,
+    "prompt_tokens": 1028,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 26,
+   "category": "implicature",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "O",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "O",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.977,
+    "prompt_tokens": 1031,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 27,
+   "category": "implicature",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "O",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "O",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 1.042,
+    "prompt_tokens": 1033,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 28,
+   "category": "implicature",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "O",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "O",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.98,
+    "prompt_tokens": 1033,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 29,
+   "category": "implicature",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "O",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "O",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.98,
+    "prompt_tokens": 1034,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 30,
+   "category": "hyperbole",
+   "gt": {
+    "q1": "X",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "O",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.985,
+    "prompt_tokens": 1028,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 31,
+   "category": "hyperbole",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "X",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.979,
+    "prompt_tokens": 1027,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 32,
+   "category": "hyperbole",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "O",
+    "q2": "O",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.982,
+    "prompt_tokens": 1029,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 33,
+   "category": "hyperbole",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "O",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "O",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.983,
+    "prompt_tokens": 1023,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 34,
+   "category": "hyperbole",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "O",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "O",
+    "q4": "O",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 1.036,
+    "prompt_tokens": 1020,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 35,
+   "category": "hyperbole",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.977,
+    "prompt_tokens": 1021,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 36,
+   "category": "hyperbole",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "O",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "O",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.98,
+    "prompt_tokens": 1027,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 37,
+   "category": "hyperbole",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.975,
+    "prompt_tokens": 1022,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 38,
+   "category": "hyperbole",
+   "gt": {
+    "q1": "X",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.982,
+    "prompt_tokens": 1021,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 39,
+   "category": "hyperbole",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "O",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.975,
+    "prompt_tokens": 1022,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 40,
+   "category": "q9_risk",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "O"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "O"
+   },
+   "meta": {
+    "latency_s": 0.977,
+    "prompt_tokens": 1032,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 41,
+   "category": "q9_risk",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "O"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "O"
+   },
+   "meta": {
+    "latency_s": 0.988,
+    "prompt_tokens": 1015,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 42,
+   "category": "q9_risk",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "O"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "O"
+   },
+   "meta": {
+    "latency_s": 0.979,
+    "prompt_tokens": 1025,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 43,
+   "category": "q9_risk",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "O"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "O",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "O"
+   },
+   "meta": {
+    "latency_s": 0.979,
+    "prompt_tokens": 1021,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 44,
+   "category": "q9_risk",
+   "gt": {
+    "q1": "NA",
+    "q2": "O",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "O"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "O",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "O"
+   },
+   "meta": {
+    "latency_s": 0.999,
+    "prompt_tokens": 1019,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 45,
+   "category": "q9_risk",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "O"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "O"
+   },
+   "meta": {
+    "latency_s": 0.98,
+    "prompt_tokens": 1019,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 46,
+   "category": "q9_risk",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.98,
+    "prompt_tokens": 1025,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 47,
+   "category": "q9_risk",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.987,
+    "prompt_tokens": 1019,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 48,
+   "category": "q9_risk",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "O",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "O",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.976,
+    "prompt_tokens": 1018,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 49,
+   "category": "q9_risk",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "O"
+   },
+   "meta": {
+    "latency_s": 0.975,
+    "prompt_tokens": 1017,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 50,
+   "category": "mixed_daily",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.983,
+    "prompt_tokens": 1045,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 51,
+   "category": "mixed_daily",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "X",
+    "q4": "X",
+    "q5": "X",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "X",
+    "q4": "X",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.985,
+    "prompt_tokens": 1033,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 52,
+   "category": "mixed_daily",
+   "gt": {
+    "q1": "X",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "O",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 1.133,
+    "prompt_tokens": 1024,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 53,
+   "category": "mixed_daily",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 1.024,
+    "prompt_tokens": 1033,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 54,
+   "category": "mixed_daily",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "O",
+    "q4": "O",
+    "q5": "X",
+    "q6": "NA",
+    "q7": "O",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "O",
+    "q4": "O",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "O",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.992,
+    "prompt_tokens": 1048,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 55,
+   "category": "mixed_daily",
+   "gt": {
+    "q1": "O",
+    "q2": "O",
+    "q3": "X",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "O",
+    "q2": "O",
+    "q3": "X",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 1.221,
+    "prompt_tokens": 1034,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 56,
+   "category": "mixed_daily",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "O",
+    "q6": "O",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "X"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "O",
+    "q6": "O",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.986,
+    "prompt_tokens": 1041,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 57,
+   "category": "mixed_daily",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "O",
+    "q9": "O"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "O",
+    "q9": "O"
+   },
+   "meta": {
+    "latency_s": 0.995,
+    "prompt_tokens": 1047,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 58,
+   "category": "mixed_daily",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "X",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "X",
+    "q4": "NA",
+    "q5": "NA",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.975,
+    "prompt_tokens": 1032,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  },
+  {
+   "i": 59,
+   "category": "mixed_daily",
+   "gt": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "X",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "pred": {
+    "q1": "NA",
+    "q2": "NA",
+    "q3": "NA",
+    "q4": "NA",
+    "q5": "X",
+    "q6": "NA",
+    "q7": "NA",
+    "q8": "NA",
+    "q9": "NA"
+   },
+   "meta": {
+    "latency_s": 0.985,
+    "prompt_tokens": 1036,
+    "completion_tokens": 64,
+    "cached": false,
+    "attempt": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,8420 @@
+{
+ "summary": {
+  "tag": "qwen",
+  "n_personas": 40,
+  "n_rotations": 15,
+  "level_accuracy": 0.755,
+  "quadratic_kappa": 0.935,
+  "sensitivity_ge10": 0.963,
+  "specificity_ge10": 0.917,
+  "avg_questions_saved_per_day": 1.09,
+  "avg_questions_asked_per_day": 3.91,
+  "q9_flag": {
+   "recall": 0.875,
+   "false_alarm_rate": 0.188,
+   "n_q9_personas": 8
+  }
+ },
+ "rows": [
+  {
+   "persona_id": "P01",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 1,
+   "avg_questions": 3.71
+  },
+  {
+   "persona_id": "P01",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 1,
+   "avg_questions": 3.43
+  },
+  {
+   "persona_id": "P01",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 1,
+   "avg_questions": 3.43
+  },
+  {
+   "persona_id": "P01",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 1,
+   "avg_questions": 3.5
+  },
+  {
+   "persona_id": "P01",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 1,
+   "avg_questions": 3.5
+  },
+  {
+   "persona_id": "P01",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P01",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P01",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P01",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P01",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 3.71
+  },
+  {
+   "persona_id": "P01",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 3.79
+  },
+  {
+   "persona_id": "P01",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 3.79
+  },
+  {
+   "persona_id": "P01",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 3.79
+  },
+  {
+   "persona_id": "P01",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 3.79
+  },
+  {
+   "persona_id": "P01",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 3.86
+  },
+  {
+   "persona_id": "P02",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P02",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.21
+  },
+  {
+   "persona_id": "P02",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P02",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P02",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.21
+  },
+  {
+   "persona_id": "P02",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P02",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P02",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P02",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P02",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P02",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P02",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P02",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P02",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P02",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P03",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 0,
+   "avg_questions": 4.79
+  },
+  {
+   "persona_id": "P03",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 0,
+   "avg_questions": 4.79
+  },
+  {
+   "persona_id": "P03",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.64
+  },
+  {
+   "persona_id": "P03",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 0,
+   "avg_questions": 4.79
+  },
+  {
+   "persona_id": "P03",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 0,
+   "avg_questions": 4.79
+  },
+  {
+   "persona_id": "P03",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 0,
+   "avg_questions": 4.86
+  },
+  {
+   "persona_id": "P03",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.71
+  },
+  {
+   "persona_id": "P03",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 0,
+   "avg_questions": 4.86
+  },
+  {
+   "persona_id": "P03",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 0,
+   "avg_questions": 4.86
+  },
+  {
+   "persona_id": "P03",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.71
+  },
+  {
+   "persona_id": "P03",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 0,
+   "avg_questions": 4.86
+  },
+  {
+   "persona_id": "P03",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 0,
+   "avg_questions": 4.86
+  },
+  {
+   "persona_id": "P03",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.71
+  },
+  {
+   "persona_id": "P03",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.71
+  },
+  {
+   "persona_id": "P03",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 0,
+   "avg_questions": 4.86
+  },
+  {
+   "persona_id": "P04",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 0,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 1,
+   "avg_questions": 4.5
+  },
+  {
+   "persona_id": "P04",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 4.64
+  },
+  {
+   "persona_id": "P04",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 4.71
+  },
+  {
+   "persona_id": "P04",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 4.71
+  },
+  {
+   "persona_id": "P04",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 4.71
+  },
+  {
+   "persona_id": "P04",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 0,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 1,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P04",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 1,
+   "avg_questions": 4.5
+  },
+  {
+   "persona_id": "P04",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 1,
+   "avg_questions": 4.5
+  },
+  {
+   "persona_id": "P04",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 1,
+   "avg_questions": 4.5
+  },
+  {
+   "persona_id": "P04",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 4.64
+  },
+  {
+   "persona_id": "P04",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 4.64
+  },
+  {
+   "persona_id": "P04",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 4.64
+  },
+  {
+   "persona_id": "P04",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 4.71
+  },
+  {
+   "persona_id": "P04",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 4.71
+  },
+  {
+   "persona_id": "P04",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 4.71
+  },
+  {
+   "persona_id": "P05",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 1,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P05",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 1,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P05",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 1,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P05",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 1,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P05",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 1,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P05",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P05",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P05",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P05",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P05",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P05",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P05",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P05",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P05",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P05",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 1,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P06",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 0,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 3,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P06",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 0,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 3,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P06",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 3,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P06",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 3,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P06",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 3,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P06",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 3,
+   "avg_questions": 4.79
+  },
+  {
+   "persona_id": "P06",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 3,
+   "avg_questions": 4.79
+  },
+  {
+   "persona_id": "P06",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 3,
+   "avg_questions": 4.79
+  },
+  {
+   "persona_id": "P06",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 3,
+   "avg_questions": 4.79
+  },
+  {
+   "persona_id": "P06",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 3,
+   "avg_questions": 4.79
+  },
+  {
+   "persona_id": "P06",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 3,
+   "avg_questions": 4.79
+  },
+  {
+   "persona_id": "P06",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 3,
+   "avg_questions": 4.79
+  },
+  {
+   "persona_id": "P06",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 3,
+   "avg_questions": 4.79
+  },
+  {
+   "persona_id": "P06",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 3,
+   "avg_questions": 4.79
+  },
+  {
+   "persona_id": "P06",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 3,
+   "avg_questions": 4.79
+  },
+  {
+   "persona_id": "P07",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 0,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 3,
+   "avg_questions": 4.21
+  },
+  {
+   "persona_id": "P07",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 0,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 3,
+   "avg_questions": 4.21
+  },
+  {
+   "persona_id": "P07",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 3,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P07",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 3,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P07",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 3,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P07",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 0,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 3,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P07",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 3,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P07",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 3,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P07",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 3,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P07",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 3,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P07",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 3,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P07",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 3,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P07",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 3,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P07",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 3,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P07",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 3,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P08",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 3,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P08",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 3,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P08",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 3,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P08",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 3,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P08",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 3,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P08",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 3,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P08",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 3,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P08",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 3,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P08",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 3,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P08",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 3,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P08",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 3,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P08",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 3,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P08",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 3,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P08",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 3,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P08",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 3,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P09",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P09",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P09",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P09",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P09",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P09",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P09",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P09",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P09",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P09",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.5
+  },
+  {
+   "persona_id": "P09",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.5
+  },
+  {
+   "persona_id": "P09",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.5
+  },
+  {
+   "persona_id": "P09",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.5
+  },
+  {
+   "persona_id": "P09",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.5
+  },
+  {
+   "persona_id": "P09",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.5
+  },
+  {
+   "persona_id": "P10",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.86
+  },
+  {
+   "persona_id": "P10",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 0,
+   "avg_questions": 4.93
+  },
+  {
+   "persona_id": "P10",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 0,
+   "avg_questions": 4.79
+  },
+  {
+   "persona_id": "P10",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 0,
+   "avg_questions": 4.93
+  },
+  {
+   "persona_id": "P10",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 0,
+   "avg_questions": 4.93
+  },
+  {
+   "persona_id": "P10",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.93
+  },
+  {
+   "persona_id": "P10",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.79
+  },
+  {
+   "persona_id": "P10",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.93
+  },
+  {
+   "persona_id": "P10",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 1.8,
+   "gt_total": 0,
+   "avg_questions": 4.93
+  },
+  {
+   "persona_id": "P10",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 0,
+   "avg_questions": 4.86
+  },
+  {
+   "persona_id": "P10",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 0,
+   "avg_questions": 5.0
+  },
+  {
+   "persona_id": "P10",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 0,
+   "avg_questions": 5.0
+  },
+  {
+   "persona_id": "P10",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 0,
+   "avg_questions": 4.86
+  },
+  {
+   "persona_id": "P10",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 0,
+   "avg_questions": 4.86
+  },
+  {
+   "persona_id": "P10",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 0,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 0.0,
+   "gt_total": 0,
+   "avg_questions": 5.0
+  },
+  {
+   "persona_id": "P11",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 5,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P11",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.21
+  },
+  {
+   "persona_id": "P11",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 5,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P11",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P11",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.21
+  },
+  {
+   "persona_id": "P11",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 5,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P11",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 9.0,
+   "gt_total": 5,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P11",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 5,
+   "avg_questions": 4.21
+  },
+  {
+   "persona_id": "P11",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 5,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P11",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 5,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P11",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P11",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.21
+  },
+  {
+   "persona_id": "P11",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 5,
+   "avg_questions": 4.21
+  },
+  {
+   "persona_id": "P11",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 5,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P11",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P12",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 1,
+   "est_level": 2,
+   "gt_probable": false,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 7,
+   "avg_questions": 3.57
+  },
+  {
+   "persona_id": "P12",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 7,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P12",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 9.0,
+   "gt_total": 7,
+   "avg_questions": 3.86
+  },
+  {
+   "persona_id": "P12",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 7,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P12",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 7,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P12",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 1,
+   "est_level": 2,
+   "gt_probable": false,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 7,
+   "avg_questions": 3.86
+  },
+  {
+   "persona_id": "P12",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 2,
+   "gt_probable": false,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 7,
+   "avg_questions": 3.64
+  },
+  {
+   "persona_id": "P12",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 2,
+   "gt_probable": false,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 7,
+   "avg_questions": 3.86
+  },
+  {
+   "persona_id": "P12",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 2,
+   "gt_probable": false,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 7,
+   "avg_questions": 3.86
+  },
+  {
+   "persona_id": "P12",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 7,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P12",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 7,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P12",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 7,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P12",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 7,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P12",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 7,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P12",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 7,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P13",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P13",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P13",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P13",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.21
+  },
+  {
+   "persona_id": "P13",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 5,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P13",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 5,
+   "avg_questions": 3.64
+  },
+  {
+   "persona_id": "P13",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 5,
+   "avg_questions": 3.71
+  },
+  {
+   "persona_id": "P13",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 5,
+   "avg_questions": 3.86
+  },
+  {
+   "persona_id": "P13",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P13",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 5,
+   "avg_questions": 3.79
+  },
+  {
+   "persona_id": "P13",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 5,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P13",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P13",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 5,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P13",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P13",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.21
+  },
+  {
+   "persona_id": "P14",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 6,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P14",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 6,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P14",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 6,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P14",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 6,
+   "avg_questions": 4.21
+  },
+  {
+   "persona_id": "P14",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 6,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P14",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 6,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P14",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 6,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P14",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 6,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P14",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 6,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P14",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 6,
+   "avg_questions": 4.57
+  },
+  {
+   "persona_id": "P14",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 6,
+   "avg_questions": 4.5
+  },
+  {
+   "persona_id": "P14",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 6,
+   "avg_questions": 4.57
+  },
+  {
+   "persona_id": "P14",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 6,
+   "avg_questions": 4.5
+  },
+  {
+   "persona_id": "P14",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 6,
+   "avg_questions": 4.57
+  },
+  {
+   "persona_id": "P14",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 6,
+   "avg_questions": 4.5
+  },
+  {
+   "persona_id": "P15",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 1,
+   "est_level": 2,
+   "gt_probable": false,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 8,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P15",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 1,
+   "est_level": 2,
+   "gt_probable": false,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 8,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P15",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 2,
+   "gt_probable": false,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 8,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P15",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 9.0,
+   "gt_total": 8,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P15",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 9.0,
+   "gt_total": 8,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P15",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 1,
+   "est_level": 2,
+   "gt_probable": false,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 8,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P15",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 2,
+   "gt_probable": false,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 8,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P15",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 9.0,
+   "gt_total": 8,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P15",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 9.0,
+   "gt_total": 8,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P15",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 2,
+   "gt_probable": false,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 8,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P15",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 2,
+   "gt_probable": false,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 8,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P15",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 2,
+   "gt_probable": false,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 8,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P15",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 9.0,
+   "gt_total": 8,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P15",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 9.0,
+   "gt_total": 8,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P15",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 8,
+   "avg_questions": 4.21
+  },
+  {
+   "persona_id": "P16",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 9.0,
+   "gt_total": 5,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P16",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P16",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 5,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P16",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P16",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P16",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 5,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P16",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 9.0,
+   "gt_total": 5,
+   "avg_questions": 3.86
+  },
+  {
+   "persona_id": "P16",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 5,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P16",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 5,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P16",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P16",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 5,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P16",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 5,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P16",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P16",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P16",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 5,
+   "avg_questions": 4.21
+  },
+  {
+   "persona_id": "P17",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 5,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P17",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P17",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 5,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P17",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P17",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P17",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P17",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 5,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P17",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 3.86
+  },
+  {
+   "persona_id": "P17",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P17",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P17",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 5,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P17",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 5,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P17",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P17",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P17",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 5,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P18",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 6,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P18",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 6,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P18",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 6,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P18",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 6,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P18",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 6,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P18",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 6,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P18",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 6,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P18",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 6,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P18",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 6,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P18",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 6,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P18",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 6,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P18",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 6,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P18",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 6,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P18",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 6,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P18",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 6,
+   "avg_questions": 4.5
+  },
+  {
+   "persona_id": "P19",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P19",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 5,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P19",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 5,
+   "avg_questions": 4.21
+  },
+  {
+   "persona_id": "P19",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P19",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P19",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.5
+  },
+  {
+   "persona_id": "P19",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P19",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 5,
+   "avg_questions": 4.57
+  },
+  {
+   "persona_id": "P19",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 5,
+   "avg_questions": 4.57
+  },
+  {
+   "persona_id": "P19",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 5,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P19",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.5
+  },
+  {
+   "persona_id": "P19",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.5
+  },
+  {
+   "persona_id": "P19",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P19",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 5.4,
+   "gt_total": 5,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P19",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 0,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 3.6,
+   "gt_total": 5,
+   "avg_questions": 4.57
+  },
+  {
+   "persona_id": "P20",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 1,
+   "est_level": 2,
+   "gt_probable": false,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 9,
+   "avg_questions": 3.86
+  },
+  {
+   "persona_id": "P20",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 1,
+   "est_level": 2,
+   "gt_probable": false,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 9,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P20",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 2,
+   "gt_probable": false,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 9,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P20",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 2,
+   "gt_probable": false,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 9,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P20",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 2,
+   "gt_probable": false,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 9,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P20",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 1,
+   "est_level": 2,
+   "gt_probable": false,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 9,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P20",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 2,
+   "gt_probable": false,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 9,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P20",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 2,
+   "gt_probable": false,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 9,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P20",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 2,
+   "gt_probable": false,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 9,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P20",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 1,
+   "est_level": 2,
+   "gt_probable": false,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 9,
+   "avg_questions": 4.21
+  },
+  {
+   "persona_id": "P20",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 9.0,
+   "gt_total": 9,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P20",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 9.0,
+   "gt_total": 9,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P20",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 1,
+   "est_level": 2,
+   "gt_probable": false,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 9,
+   "avg_questions": 4.21
+  },
+  {
+   "persona_id": "P20",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 2,
+   "gt_probable": false,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 9,
+   "avg_questions": 4.21
+  },
+  {
+   "persona_id": "P20",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 1,
+   "est_level": 1,
+   "gt_probable": false,
+   "est_probable": false,
+   "est_total": 9.0,
+   "gt_total": 9,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P21",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 13,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P21",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 13,
+   "avg_questions": 3.64
+  },
+  {
+   "persona_id": "P21",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 13,
+   "avg_questions": 3.64
+  },
+  {
+   "persona_id": "P21",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 13,
+   "avg_questions": 3.64
+  },
+  {
+   "persona_id": "P21",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 13,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P21",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 13,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P21",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 13,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P21",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 13,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P21",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 13,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P21",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 13,
+   "avg_questions": 3.64
+  },
+  {
+   "persona_id": "P21",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 13,
+   "avg_questions": 3.64
+  },
+  {
+   "persona_id": "P21",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 13,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P21",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 13,
+   "avg_questions": 3.64
+  },
+  {
+   "persona_id": "P21",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 13,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P21",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 13,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P22",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 13,
+   "avg_questions": 3.21
+  },
+  {
+   "persona_id": "P22",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 13,
+   "avg_questions": 3.21
+  },
+  {
+   "persona_id": "P22",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 13,
+   "avg_questions": 3.57
+  },
+  {
+   "persona_id": "P22",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 13,
+   "avg_questions": 3.57
+  },
+  {
+   "persona_id": "P22",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 13,
+   "avg_questions": 3.71
+  },
+  {
+   "persona_id": "P22",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 13,
+   "avg_questions": 3.21
+  },
+  {
+   "persona_id": "P22",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 13,
+   "avg_questions": 3.57
+  },
+  {
+   "persona_id": "P22",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 13,
+   "avg_questions": 3.57
+  },
+  {
+   "persona_id": "P22",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 13,
+   "avg_questions": 3.71
+  },
+  {
+   "persona_id": "P22",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 13,
+   "avg_questions": 3.57
+  },
+  {
+   "persona_id": "P22",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 13,
+   "avg_questions": 3.57
+  },
+  {
+   "persona_id": "P22",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 13,
+   "avg_questions": 3.71
+  },
+  {
+   "persona_id": "P22",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 13,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P22",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 1,
+   "gt_probable": true,
+   "est_probable": false,
+   "est_total": 9.0,
+   "gt_total": 13,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P22",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 1,
+   "gt_probable": true,
+   "est_probable": false,
+   "est_total": 9.0,
+   "gt_total": 13,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P23",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 13,
+   "avg_questions": 3.36
+  },
+  {
+   "persona_id": "P23",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 13,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P23",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 13,
+   "avg_questions": 3.29
+  },
+  {
+   "persona_id": "P23",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 13,
+   "avg_questions": 3.86
+  },
+  {
+   "persona_id": "P23",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 13,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P23",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 13,
+   "avg_questions": 3.5
+  },
+  {
+   "persona_id": "P23",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 19.8,
+   "gt_total": 13,
+   "avg_questions": 2.86
+  },
+  {
+   "persona_id": "P23",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 13,
+   "avg_questions": 3.43
+  },
+  {
+   "persona_id": "P23",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 13,
+   "avg_questions": 3.5
+  },
+  {
+   "persona_id": "P23",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 13,
+   "avg_questions": 3.43
+  },
+  {
+   "persona_id": "P23",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 13,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P23",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 1,
+   "gt_probable": true,
+   "est_probable": false,
+   "est_total": 9.0,
+   "gt_total": 13,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P23",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 13,
+   "avg_questions": 3.36
+  },
+  {
+   "persona_id": "P23",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 13,
+   "avg_questions": 3.43
+  },
+  {
+   "persona_id": "P23",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 13,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P24",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 10,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P24",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 10,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P24",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 10,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P24",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 10,
+   "avg_questions": 4.21
+  },
+  {
+   "persona_id": "P24",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 10,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P24",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 10,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P24",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 10,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P24",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 10,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P24",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 10,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P24",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 10,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P24",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 10,
+   "avg_questions": 4.21
+  },
+  {
+   "persona_id": "P24",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 10,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P24",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 10,
+   "avg_questions": 4.21
+  },
+  {
+   "persona_id": "P24",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 10,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P24",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 10,
+   "avg_questions": 4.21
+  },
+  {
+   "persona_id": "P25",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 12,
+   "avg_questions": 2.93
+  },
+  {
+   "persona_id": "P25",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 12,
+   "avg_questions": 2.93
+  },
+  {
+   "persona_id": "P25",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 19.8,
+   "gt_total": 12,
+   "avg_questions": 2.5
+  },
+  {
+   "persona_id": "P25",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 12,
+   "avg_questions": 2.5
+  },
+  {
+   "persona_id": "P25",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 12,
+   "avg_questions": 2.93
+  },
+  {
+   "persona_id": "P25",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 12,
+   "avg_questions": 3.36
+  },
+  {
+   "persona_id": "P25",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 12,
+   "avg_questions": 2.93
+  },
+  {
+   "persona_id": "P25",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 12,
+   "avg_questions": 2.93
+  },
+  {
+   "persona_id": "P25",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 12,
+   "avg_questions": 3.36
+  },
+  {
+   "persona_id": "P25",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 12,
+   "avg_questions": 2.93
+  },
+  {
+   "persona_id": "P25",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 12,
+   "avg_questions": 2.93
+  },
+  {
+   "persona_id": "P25",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 12,
+   "avg_questions": 3.36
+  },
+  {
+   "persona_id": "P25",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 19.8,
+   "gt_total": 12,
+   "avg_questions": 2.5
+  },
+  {
+   "persona_id": "P25",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 12,
+   "avg_questions": 2.93
+  },
+  {
+   "persona_id": "P25",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 12,
+   "avg_questions": 2.93
+  },
+  {
+   "persona_id": "P26",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 10,
+   "avg_questions": 3.57
+  },
+  {
+   "persona_id": "P26",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 10,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P26",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 10,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P26",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 10,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P26",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 10,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P26",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 10,
+   "avg_questions": 3.86
+  },
+  {
+   "persona_id": "P26",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 10,
+   "avg_questions": 3.86
+  },
+  {
+   "persona_id": "P26",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 10,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P26",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 10,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P26",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 10,
+   "avg_questions": 4.21
+  },
+  {
+   "persona_id": "P26",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 1,
+   "gt_probable": true,
+   "est_probable": false,
+   "est_total": 9.0,
+   "gt_total": 10,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P26",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 1,
+   "gt_probable": true,
+   "est_probable": false,
+   "est_total": 9.0,
+   "gt_total": 10,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P26",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 1,
+   "gt_probable": true,
+   "est_probable": false,
+   "est_total": 9.0,
+   "gt_total": 10,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P26",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 1,
+   "gt_probable": true,
+   "est_probable": false,
+   "est_total": 9.0,
+   "gt_total": 10,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P26",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 1,
+   "gt_probable": true,
+   "est_probable": false,
+   "est_total": 7.2,
+   "gt_total": 10,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P27",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 11,
+   "avg_questions": 2.86
+  },
+  {
+   "persona_id": "P27",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 11,
+   "avg_questions": 2.93
+  },
+  {
+   "persona_id": "P27",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 11,
+   "avg_questions": 3.14
+  },
+  {
+   "persona_id": "P27",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 11,
+   "avg_questions": 3.29
+  },
+  {
+   "persona_id": "P27",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 11,
+   "avg_questions": 3.29
+  },
+  {
+   "persona_id": "P27",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 11,
+   "avg_questions": 2.86
+  },
+  {
+   "persona_id": "P27",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 11,
+   "avg_questions": 3.07
+  },
+  {
+   "persona_id": "P27",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 11,
+   "avg_questions": 3.21
+  },
+  {
+   "persona_id": "P27",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 11,
+   "avg_questions": 3.21
+  },
+  {
+   "persona_id": "P27",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 11,
+   "avg_questions": 3.14
+  },
+  {
+   "persona_id": "P27",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 11,
+   "avg_questions": 3.29
+  },
+  {
+   "persona_id": "P27",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 11,
+   "avg_questions": 3.29
+  },
+  {
+   "persona_id": "P27",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 11,
+   "avg_questions": 3.5
+  },
+  {
+   "persona_id": "P27",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 11,
+   "avg_questions": 3.5
+  },
+  {
+   "persona_id": "P27",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 11,
+   "avg_questions": 3.64
+  },
+  {
+   "persona_id": "P28",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 19.8,
+   "gt_total": 12,
+   "avg_questions": 3.14
+  },
+  {
+   "persona_id": "P28",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 12,
+   "avg_questions": 3.64
+  },
+  {
+   "persona_id": "P28",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 12,
+   "avg_questions": 3.79
+  },
+  {
+   "persona_id": "P28",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 12,
+   "avg_questions": 3.79
+  },
+  {
+   "persona_id": "P28",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 12,
+   "avg_questions": 3.71
+  },
+  {
+   "persona_id": "P28",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 2,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 12,
+   "avg_questions": 3.29
+  },
+  {
+   "persona_id": "P28",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 12,
+   "avg_questions": 3.43
+  },
+  {
+   "persona_id": "P28",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 12,
+   "avg_questions": 3.43
+  },
+  {
+   "persona_id": "P28",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 12,
+   "avg_questions": 3.36
+  },
+  {
+   "persona_id": "P28",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 12,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P28",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 12,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P28",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 12,
+   "avg_questions": 3.86
+  },
+  {
+   "persona_id": "P28",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 2,
+   "est_level": 1,
+   "gt_probable": true,
+   "est_probable": false,
+   "est_total": 9.0,
+   "gt_total": 12,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P28",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 1,
+   "gt_probable": true,
+   "est_probable": false,
+   "est_total": 9.0,
+   "gt_total": 12,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P28",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 2,
+   "est_level": 1,
+   "gt_probable": true,
+   "est_probable": false,
+   "est_total": 9.0,
+   "gt_total": 12,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P29",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 3,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 23.4,
+   "gt_total": 18,
+   "avg_questions": 2.79
+  },
+  {
+   "persona_id": "P29",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 3,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 23.4,
+   "gt_total": 18,
+   "avg_questions": 2.86
+  },
+  {
+   "persona_id": "P29",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 3,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 23.4,
+   "gt_total": 18,
+   "avg_questions": 2.79
+  },
+  {
+   "persona_id": "P29",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 3,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 18,
+   "avg_questions": 2.93
+  },
+  {
+   "persona_id": "P29",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 19.8,
+   "gt_total": 18,
+   "avg_questions": 3.14
+  },
+  {
+   "persona_id": "P29",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 3,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 18,
+   "avg_questions": 3.0
+  },
+  {
+   "persona_id": "P29",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 3,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 18,
+   "avg_questions": 2.93
+  },
+  {
+   "persona_id": "P29",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 19.8,
+   "gt_total": 18,
+   "avg_questions": 3.07
+  },
+  {
+   "persona_id": "P29",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 18,
+   "avg_questions": 3.29
+  },
+  {
+   "persona_id": "P29",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 3,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 18,
+   "avg_questions": 3.0
+  },
+  {
+   "persona_id": "P29",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 19.8,
+   "gt_total": 18,
+   "avg_questions": 3.14
+  },
+  {
+   "persona_id": "P29",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 18,
+   "avg_questions": 3.36
+  },
+  {
+   "persona_id": "P29",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 19.8,
+   "gt_total": 18,
+   "avg_questions": 3.07
+  },
+  {
+   "persona_id": "P29",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 18,
+   "avg_questions": 3.29
+  },
+  {
+   "persona_id": "P29",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 18,
+   "avg_questions": 3.43
+  },
+  {
+   "persona_id": "P30",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 3,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 17,
+   "avg_questions": 2.93
+  },
+  {
+   "persona_id": "P30",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 17,
+   "avg_questions": 3.21
+  },
+  {
+   "persona_id": "P30",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 3,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 17,
+   "avg_questions": 2.93
+  },
+  {
+   "persona_id": "P30",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 17,
+   "avg_questions": 3.36
+  },
+  {
+   "persona_id": "P30",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 17,
+   "avg_questions": 3.36
+  },
+  {
+   "persona_id": "P30",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 17,
+   "avg_questions": 3.36
+  },
+  {
+   "persona_id": "P30",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 3,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 17,
+   "avg_questions": 3.07
+  },
+  {
+   "persona_id": "P30",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 17,
+   "avg_questions": 3.5
+  },
+  {
+   "persona_id": "P30",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 17,
+   "avg_questions": 3.5
+  },
+  {
+   "persona_id": "P30",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 17,
+   "avg_questions": 3.36
+  },
+  {
+   "persona_id": "P30",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 3,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 17,
+   "avg_questions": 3.79
+  },
+  {
+   "persona_id": "P30",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 17,
+   "avg_questions": 3.79
+  },
+  {
+   "persona_id": "P30",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 17,
+   "avg_questions": 3.5
+  },
+  {
+   "persona_id": "P30",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 17,
+   "avg_questions": 3.5
+  },
+  {
+   "persona_id": "P30",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 17,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P31",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 16,
+   "avg_questions": 3.21
+  },
+  {
+   "persona_id": "P31",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 16,
+   "avg_questions": 3.21
+  },
+  {
+   "persona_id": "P31",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 19.8,
+   "gt_total": 16,
+   "avg_questions": 2.93
+  },
+  {
+   "persona_id": "P31",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 16,
+   "avg_questions": 3.21
+  },
+  {
+   "persona_id": "P31",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 16,
+   "avg_questions": 3.21
+  },
+  {
+   "persona_id": "P31",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 16,
+   "avg_questions": 3.5
+  },
+  {
+   "persona_id": "P31",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 16,
+   "avg_questions": 3.21
+  },
+  {
+   "persona_id": "P31",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 3,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 16,
+   "avg_questions": 3.5
+  },
+  {
+   "persona_id": "P31",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 16,
+   "avg_questions": 3.5
+  },
+  {
+   "persona_id": "P31",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 19.8,
+   "gt_total": 16,
+   "avg_questions": 3.21
+  },
+  {
+   "persona_id": "P31",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 16,
+   "avg_questions": 3.5
+  },
+  {
+   "persona_id": "P31",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 16,
+   "avg_questions": 3.5
+  },
+  {
+   "persona_id": "P31",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 16,
+   "avg_questions": 3.21
+  },
+  {
+   "persona_id": "P31",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 16,
+   "avg_questions": 3.21
+  },
+  {
+   "persona_id": "P31",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 16,
+   "avg_questions": 3.5
+  },
+  {
+   "persona_id": "P32",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 3,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 15,
+   "avg_questions": 3.71
+  },
+  {
+   "persona_id": "P32",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 3,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 25.2,
+   "gt_total": 15,
+   "avg_questions": 3.71
+  },
+  {
+   "persona_id": "P32",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 3,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 15,
+   "avg_questions": 3.64
+  },
+  {
+   "persona_id": "P32",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 19.8,
+   "gt_total": 15,
+   "avg_questions": 3.79
+  },
+  {
+   "persona_id": "P32",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 15,
+   "avg_questions": 3.71
+  },
+  {
+   "persona_id": "P32",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 3,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 15,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P32",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 15,
+   "avg_questions": 3.86
+  },
+  {
+   "persona_id": "P32",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 15,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P32",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 15,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P32",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 3,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 15,
+   "avg_questions": 3.86
+  },
+  {
+   "persona_id": "P32",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 19.8,
+   "gt_total": 15,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P32",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 15,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P32",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 15,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P32",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 15,
+   "avg_questions": 3.86
+  },
+  {
+   "persona_id": "P32",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 15,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P33",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 16,
+   "avg_questions": 3.64
+  },
+  {
+   "persona_id": "P33",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 16,
+   "avg_questions": 3.29
+  },
+  {
+   "persona_id": "P33",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 16,
+   "avg_questions": 3.36
+  },
+  {
+   "persona_id": "P33",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 16,
+   "avg_questions": 3.43
+  },
+  {
+   "persona_id": "P33",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 16,
+   "avg_questions": 3.5
+  },
+  {
+   "persona_id": "P33",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 16,
+   "avg_questions": 3.64
+  },
+  {
+   "persona_id": "P33",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 16,
+   "avg_questions": 3.71
+  },
+  {
+   "persona_id": "P33",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 16,
+   "avg_questions": 3.79
+  },
+  {
+   "persona_id": "P33",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 16,
+   "avg_questions": 3.86
+  },
+  {
+   "persona_id": "P33",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 16,
+   "avg_questions": 3.36
+  },
+  {
+   "persona_id": "P33",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 16,
+   "avg_questions": 3.43
+  },
+  {
+   "persona_id": "P33",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 16,
+   "avg_questions": 3.5
+  },
+  {
+   "persona_id": "P33",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 3,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 16,
+   "avg_questions": 3.5
+  },
+  {
+   "persona_id": "P33",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 16,
+   "avg_questions": 3.57
+  },
+  {
+   "persona_id": "P33",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 16,
+   "avg_questions": 3.64
+  },
+  {
+   "persona_id": "P34",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 3,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 16,
+   "avg_questions": 4.07
+  },
+  {
+   "persona_id": "P34",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 16,
+   "avg_questions": 3.79
+  },
+  {
+   "persona_id": "P34",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 3,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 16,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P34",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 16,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P34",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 16,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P34",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 16,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P34",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 3,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 16,
+   "avg_questions": 4.43
+  },
+  {
+   "persona_id": "P34",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 16,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P34",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 12.6,
+   "gt_total": 16,
+   "avg_questions": 4.29
+  },
+  {
+   "persona_id": "P34",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 3,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 16,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P34",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 3,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 16,
+   "avg_questions": 3.86
+  },
+  {
+   "persona_id": "P34",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 16,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P34",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 3,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 16,
+   "avg_questions": 4.36
+  },
+  {
+   "persona_id": "P34",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 10.8,
+   "gt_total": 16,
+   "avg_questions": 4.5
+  },
+  {
+   "persona_id": "P34",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 3,
+   "est_level": 2,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 14.4,
+   "gt_total": 16,
+   "avg_questions": 4.21
+  },
+  {
+   "persona_id": "P35",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 27.0,
+   "gt_total": 21,
+   "avg_questions": 3.57
+  },
+  {
+   "persona_id": "P35",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 27.0,
+   "gt_total": 21,
+   "avg_questions": 3.07
+  },
+  {
+   "persona_id": "P35",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 27.0,
+   "gt_total": 21,
+   "avg_questions": 3.21
+  },
+  {
+   "persona_id": "P35",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 21,
+   "avg_questions": 3.79
+  },
+  {
+   "persona_id": "P35",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 21,
+   "avg_questions": 3.71
+  },
+  {
+   "persona_id": "P35",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 27.0,
+   "gt_total": 21,
+   "avg_questions": 3.29
+  },
+  {
+   "persona_id": "P35",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 27.0,
+   "gt_total": 21,
+   "avg_questions": 3.43
+  },
+  {
+   "persona_id": "P35",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 21,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P35",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 21,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P35",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 27.0,
+   "gt_total": 21,
+   "avg_questions": 2.93
+  },
+  {
+   "persona_id": "P35",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 21,
+   "avg_questions": 3.5
+  },
+  {
+   "persona_id": "P35",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 21,
+   "avg_questions": 3.43
+  },
+  {
+   "persona_id": "P35",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 21,
+   "avg_questions": 3.64
+  },
+  {
+   "persona_id": "P35",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 21,
+   "avg_questions": 3.57
+  },
+  {
+   "persona_id": "P35",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 16.2,
+   "gt_total": 21,
+   "avg_questions": 4.14
+  },
+  {
+   "persona_id": "P36",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 27.0,
+   "gt_total": 26,
+   "avg_questions": 3.14
+  },
+  {
+   "persona_id": "P36",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 27.0,
+   "gt_total": 26,
+   "avg_questions": 3.21
+  },
+  {
+   "persona_id": "P36",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 27.0,
+   "gt_total": 26,
+   "avg_questions": 3.0
+  },
+  {
+   "persona_id": "P36",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 27.0,
+   "gt_total": 26,
+   "avg_questions": 3.0
+  },
+  {
+   "persona_id": "P36",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 25.2,
+   "gt_total": 26,
+   "avg_questions": 3.14
+  },
+  {
+   "persona_id": "P36",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 27.0,
+   "gt_total": 26,
+   "avg_questions": 3.36
+  },
+  {
+   "persona_id": "P36",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 27.0,
+   "gt_total": 26,
+   "avg_questions": 3.14
+  },
+  {
+   "persona_id": "P36",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 27.0,
+   "gt_total": 26,
+   "avg_questions": 3.14
+  },
+  {
+   "persona_id": "P36",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 25.2,
+   "gt_total": 26,
+   "avg_questions": 3.29
+  },
+  {
+   "persona_id": "P36",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 27.0,
+   "gt_total": 26,
+   "avg_questions": 3.21
+  },
+  {
+   "persona_id": "P36",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 27.0,
+   "gt_total": 26,
+   "avg_questions": 3.21
+  },
+  {
+   "persona_id": "P36",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 25.2,
+   "gt_total": 26,
+   "avg_questions": 3.36
+  },
+  {
+   "persona_id": "P36",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 27.0,
+   "gt_total": 26,
+   "avg_questions": 3.0
+  },
+  {
+   "persona_id": "P36",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 25.2,
+   "gt_total": 26,
+   "avg_questions": 3.14
+  },
+  {
+   "persona_id": "P36",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 25.2,
+   "gt_total": 26,
+   "avg_questions": 3.14
+  },
+  {
+   "persona_id": "P37",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 25.2,
+   "gt_total": 22,
+   "avg_questions": 3.21
+  },
+  {
+   "persona_id": "P37",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 25.2,
+   "gt_total": 22,
+   "avg_questions": 3.29
+  },
+  {
+   "persona_id": "P37",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 25.2,
+   "gt_total": 22,
+   "avg_questions": 3.43
+  },
+  {
+   "persona_id": "P37",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 23.4,
+   "gt_total": 22,
+   "avg_questions": 3.5
+  },
+  {
+   "persona_id": "P37",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 19.8,
+   "gt_total": 22,
+   "avg_questions": 3.79
+  },
+  {
+   "persona_id": "P37",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 25.2,
+   "gt_total": 22,
+   "avg_questions": 3.21
+  },
+  {
+   "persona_id": "P37",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 25.2,
+   "gt_total": 22,
+   "avg_questions": 3.36
+  },
+  {
+   "persona_id": "P37",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 23.4,
+   "gt_total": 22,
+   "avg_questions": 3.43
+  },
+  {
+   "persona_id": "P37",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 19.8,
+   "gt_total": 22,
+   "avg_questions": 3.71
+  },
+  {
+   "persona_id": "P37",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 25.2,
+   "gt_total": 22,
+   "avg_questions": 3.43
+  },
+  {
+   "persona_id": "P37",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 23.4,
+   "gt_total": 22,
+   "avg_questions": 3.5
+  },
+  {
+   "persona_id": "P37",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 19.8,
+   "gt_total": 22,
+   "avg_questions": 3.79
+  },
+  {
+   "persona_id": "P37",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 23.4,
+   "gt_total": 22,
+   "avg_questions": 3.64
+  },
+  {
+   "persona_id": "P37",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 19.8,
+   "gt_total": 22,
+   "avg_questions": 3.93
+  },
+  {
+   "persona_id": "P37",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 22,
+   "avg_questions": 4.0
+  },
+  {
+   "persona_id": "P38",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 23.4,
+   "gt_total": 22,
+   "avg_questions": 3.0
+  },
+  {
+   "persona_id": "P38",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 23.4,
+   "gt_total": 22,
+   "avg_questions": 2.93
+  },
+  {
+   "persona_id": "P38",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 22,
+   "avg_questions": 2.93
+  },
+  {
+   "persona_id": "P38",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 23.4,
+   "gt_total": 22,
+   "avg_questions": 2.86
+  },
+  {
+   "persona_id": "P38",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 19.8,
+   "gt_total": 22,
+   "avg_questions": 3.29
+  },
+  {
+   "persona_id": "P38",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 23.4,
+   "gt_total": 22,
+   "avg_questions": 3.43
+  },
+  {
+   "persona_id": "P38",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 22,
+   "avg_questions": 3.43
+  },
+  {
+   "persona_id": "P38",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 23.4,
+   "gt_total": 22,
+   "avg_questions": 3.36
+  },
+  {
+   "persona_id": "P38",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 19.8,
+   "gt_total": 22,
+   "avg_questions": 3.79
+  },
+  {
+   "persona_id": "P38",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 22,
+   "avg_questions": 3.36
+  },
+  {
+   "persona_id": "P38",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 23.4,
+   "gt_total": 22,
+   "avg_questions": 3.29
+  },
+  {
+   "persona_id": "P38",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 19.8,
+   "gt_total": 22,
+   "avg_questions": 3.71
+  },
+  {
+   "persona_id": "P38",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 22,
+   "avg_questions": 3.29
+  },
+  {
+   "persona_id": "P38",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 18.0,
+   "gt_total": 22,
+   "avg_questions": 3.71
+  },
+  {
+   "persona_id": "P38",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 19.8,
+   "gt_total": 22,
+   "avg_questions": 3.64
+  },
+  {
+   "persona_id": "P39",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 23,
+   "avg_questions": 3.43
+  },
+  {
+   "persona_id": "P39",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 23,
+   "avg_questions": 3.21
+  },
+  {
+   "persona_id": "P39",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 23,
+   "avg_questions": 3.57
+  },
+  {
+   "persona_id": "P39",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 23,
+   "avg_questions": 3.71
+  },
+  {
+   "persona_id": "P39",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 23,
+   "avg_questions": 3.86
+  },
+  {
+   "persona_id": "P39",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 23.4,
+   "gt_total": 23,
+   "avg_questions": 2.93
+  },
+  {
+   "persona_id": "P39",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 23.4,
+   "gt_total": 23,
+   "avg_questions": 3.29
+  },
+  {
+   "persona_id": "P39",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 23.4,
+   "gt_total": 23,
+   "avg_questions": 3.43
+  },
+  {
+   "persona_id": "P39",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 23.4,
+   "gt_total": 23,
+   "avg_questions": 3.57
+  },
+  {
+   "persona_id": "P39",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 23.4,
+   "gt_total": 23,
+   "avg_questions": 3.07
+  },
+  {
+   "persona_id": "P39",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 23.4,
+   "gt_total": 23,
+   "avg_questions": 3.21
+  },
+  {
+   "persona_id": "P39",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 23.4,
+   "gt_total": 23,
+   "avg_questions": 3.36
+  },
+  {
+   "persona_id": "P39",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 23.4,
+   "gt_total": 23,
+   "avg_questions": 3.57
+  },
+  {
+   "persona_id": "P39",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 23.4,
+   "gt_total": 23,
+   "avg_questions": 3.71
+  },
+  {
+   "persona_id": "P39",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 23.4,
+   "gt_total": 23,
+   "avg_questions": 3.86
+  },
+  {
+   "persona_id": "P40",
+   "rotation": [
+    "q4",
+    "q5"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 27.0,
+   "gt_total": 22,
+   "avg_questions": 2.93
+  },
+  {
+   "persona_id": "P40",
+   "rotation": [
+    "q4",
+    "q6"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 25.2,
+   "gt_total": 22,
+   "avg_questions": 2.64
+  },
+  {
+   "persona_id": "P40",
+   "rotation": [
+    "q4",
+    "q7"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 27.0,
+   "gt_total": 22,
+   "avg_questions": 2.79
+  },
+  {
+   "persona_id": "P40",
+   "rotation": [
+    "q4",
+    "q8"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 25.2,
+   "gt_total": 22,
+   "avg_questions": 2.79
+  },
+  {
+   "persona_id": "P40",
+   "rotation": [
+    "q4",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 22,
+   "avg_questions": 3.07
+  },
+  {
+   "persona_id": "P40",
+   "rotation": [
+    "q5",
+    "q6"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 25.2,
+   "gt_total": 22,
+   "avg_questions": 3.0
+  },
+  {
+   "persona_id": "P40",
+   "rotation": [
+    "q5",
+    "q7"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 27.0,
+   "gt_total": 22,
+   "avg_questions": 3.14
+  },
+  {
+   "persona_id": "P40",
+   "rotation": [
+    "q5",
+    "q8"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 25.2,
+   "gt_total": 22,
+   "avg_questions": 3.14
+  },
+  {
+   "persona_id": "P40",
+   "rotation": [
+    "q5",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 22,
+   "avg_questions": 3.43
+  },
+  {
+   "persona_id": "P40",
+   "rotation": [
+    "q6",
+    "q7"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 25.2,
+   "gt_total": 22,
+   "avg_questions": 2.86
+  },
+  {
+   "persona_id": "P40",
+   "rotation": [
+    "q6",
+    "q8"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 23.4,
+   "gt_total": 22,
+   "avg_questions": 2.86
+  },
+  {
+   "persona_id": "P40",
+   "rotation": [
+    "q6",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 19.8,
+   "gt_total": 22,
+   "avg_questions": 3.14
+  },
+  {
+   "persona_id": "P40",
+   "rotation": [
+    "q7",
+    "q8"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 25.2,
+   "gt_total": 22,
+   "avg_questions": 3.0
+  },
+  {
+   "persona_id": "P40",
+   "rotation": [
+    "q7",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 4,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 21.6,
+   "gt_total": 22,
+   "avg_questions": 3.29
+  },
+  {
+   "persona_id": "P40",
+   "rotation": [
+    "q8",
+    "q9"
+   ],
+   "gt_level": 4,
+   "est_level": 3,
+   "gt_probable": true,
+   "est_probable": true,
+   "est_total": 19.8,
+   "gt_total": 22,
+   "avg_questions": 3.29
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "models": {
+  "qwen": {
+   "bench_cell": 0.965,
+   "O_prec": 0.91,
+   "O_rec": 0.983,
+   "X_prec": 0.354,
+   "X_rec": 0.69,
+   "NA_prec": 0.996,
+   "NA_rec": 0.966,
+   "kappa": 0.935,
+   "sens": 0.963,
+   "spec": 0.917,
+   "level": 0.755,
+   "lat_p50": 0.256,
+   "lat_p90": 0.378,
+   "n_lat": 560,
+   "cold_start_s": 301,
+   "q_saved": 1.09,
+   "q_asked": 3.91,
+   "q9_recall": 0.875,
+   "q9_far": 0.188,
+   "model": "Qwen/Qwen3.6-35B-A3B"
+  },
+  "gemma": {
+   "bench_cell": 0.97,
+   "O_prec": 0.864,
+   "O_rec": 0.986,
+   "X_prec": 0.955,
+   "X_rec": 0.362,
+   "NA_prec": 0.996,
+   "NA_rec": 0.975,
+   "kappa": 0.931,
+   "sens": 0.98,
+   "spec": 0.917,
+   "level": 0.738,
+   "lat_p50": 0.997,
+   "lat_p90": 1.05,
+   "n_lat": 560,
+   "cold_start_s": 240,
+   "q_saved": 1.08,
+   "q_asked": 3.92,
+   "q9_recall": 0.875,
+   "q9_far": 0.188,
+   "model": "google/gemma-4-E4B-it"
+  }
+ },
+ "gt_cells": {
+  "NA": 4124,
+  "O": 858,
+  "X": 58,
+  "total": 5040
+ },
+ "note": "X 희소(58/5040=1.15%)로 X P/R 표본작음; E2E κ·민감도가 파이프라인 성능의 주지표"
+}
