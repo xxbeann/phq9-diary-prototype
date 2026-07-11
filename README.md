@@ -1,112 +1,110 @@
-# PHQ-9 Diary-based Adaptive Screening (Prototype)
+# PHQ-9 일기 기반 적응형 선별 (프로토타입)
 
-A prototype that extends a hybrid PHQ-9 item-selection method with a large language
-model (LLM) that reads a free-form **daily diary** and classifies, per PHQ-9 item,
-whether that symptom appeared. Items the diary already answers skip their questions;
-only unmentioned items are asked. This is a companion to the depression self-screening
-service **「당신의 하루는」** and the reproduction repository
-[`phq9-hybrid-reproduction`](https://github.com/xxbeann/phq9-hybrid-reproduction).
+하이브리드 PHQ-9 문항 선택 기법을, **자유 서술 일기**를 읽어 문항별로 해당 증상이
+나타났는지 판별하는 대규모 언어모델(LLM)로 확장한 프로토타입이다. 일기가 이미 답한
+문항은 질문을 건너뛰고, 언급되지 않은 문항만 묻는다. 우울 자가진단 서비스
+**「당신의 하루는」**과 재현 저장소
+[`phq9-hybrid-reproduction`](https://github.com/xxbeann/phq9-hybrid-reproduction)의
+동반 저장소다.
 
-## Idea
+## 핵심 아이디어
 
-The app never asks for a 0–3 item score directly. It collects daily **O/X** answers over
-two weeks, converts the frequency to a 0–3 score per item, and estimates the full 9-item
-PHQ-9 total with an equal-weight estimator **T̂ = 9·Σ/5** (5 answered items → 0–27 scale).
+앱은 0~3점 문항 점수를 직접 묻지 않는다. 2주 동안 매일 **O/X** 응답을 모아, 그 빈도를
+문항별 0~3점으로 환산하고, 동일가중 추정량 **T̂ = 9·Σ/5**로 전체 9문항 PHQ-9 총점을
+추정한다(5문항 응답 → 0~27 척도).
 
-So applying an LLM to a diary is **not** the hard problem of "quantifying depression."
-It is a tractable per-item **3-way text classification**:
+따라서 일기에 LLM을 적용하는 일은 "우울을 정량화한다"는 어려운 문제가 **아니라**,
+다루기 쉬운 문항별 **3분류 텍스트 판별**이다:
 
-- **O** — the symptom appeared in today's entry (explicit or implied)
-- **X** — the entry explicitly states the symptom was absent / fine
-- **NA** — not mentioned. This is *missing*, **not** X. Counting silence as X would
-  undercount the frequency.
+- **O** — 오늘 일기에 그 증상이 나타남(명시적이거나 함축적으로)
+- **X** — 그 증상이 없다/괜찮다고 일기에 분명히 밝힘
+- **미언급(NA)** — 일기에 언급이 없음. 이는 *결측*일 뿐 **X가 아니다**. 침묵을 X로
+  세면 빈도가 적게 잡힌다.
 
-Diary-filled items skip their questions, so the response burden shrinks from **9 → 5 →
-0–2** questions on days the user writes a diary. Because every item is screened every day,
-**q9 (suicidal ideation)** is monitored continuously and raises an immediate safety flag
-regardless of the estimated score.
+일기가 채운 문항은 질문을 건너뛰므로, 일기를 쓴 날은 응답 부담이 **9 → 5 → 0~2**문항으로
+줄어든다. 모든 문항을 매일 판별하므로 **q9(자살 사고)**는 추정 점수와 무관하게 상시
+감시되어 즉시 안전 플래그를 띄운다.
 
-## Pipeline
+## 파이프라인
 
 ```
-diary text
-  → LLM (Qwen / Gemma) per-item O / X / NA
-  → adaptive Q&A (fixed 3 + random 2; skip diary-filled, ask only NA)
-  → 14-day O/X frequency
-  → 0–3 score conversion
-  → T̂ = 9·Σ/5  →  severity level
-  → q9 always-on safety flag
+일기 텍스트
+  → LLM(Qwen / Gemma) 문항별 O / X / 미언급
+  → 적응형 문답(고정 3 + 랜덤 2; 일기가 채운 문항은 생략, 미언급만 질문)
+  → 14일 O/X 빈도
+  → 0~3점 환산
+  → T̂ = 9·Σ/5  →  중증도 분류
+  → q9 상시 안전 플래그
 ```
 
-## Preliminary results (synthetic benchmark)
+## 예비 결과 (합성 벤치마크)
 
-560 synthetic diaries (40 NHANES-derived personas × 14 days) classified per item, then
-aggregated over all 15 rotation pairs. **Preliminary and synthetic** — real-user
-validation is future work.
+합성 일기 560건(NHANES 응답에서 뽑은 가상 사용자 40명 × 14일)을 문항별로 판별한 뒤,
+가능한 15개 회전쌍 전체에 대해 집계했다. **예비적이며 합성 데이터** 기준이다 — 실제
+사용자 검증은 향후 과제.
 
-| Model | Cell acc | O recall | quad. κ | Sens ≥10 | Spec ≥10 | q9 recall | Latency (median) |
+| 모델 | 문항 정확도 | O 재현율 | quad. κ | 민감도 ≥10 | 특이도 ≥10 | q9 재현율 | 지연(중앙값) |
 |---|---|---|---|---|---|---|---|
-| Qwen3.6-35B-A3B | 0.965 | 0.983 | 0.935 | 0.963 | 0.917 | 0.875 | 0.26 s |
-| Gemma-4-E4B | 0.970 | 0.986 | 0.931 | 0.980 | 0.917 | 0.875 | 1.00 s |
+| Qwen3.6-35B-A3B | 0.965 | 0.983 | 0.935 | 0.963 | 0.917 | 0.875 | 0.26초 |
+| Gemma-4-E4B | 0.970 | 0.986 | 0.931 | 0.980 | 0.917 | 0.875 | 1.00초 |
 
-A **4B** model matches a **35B** model across the key metrics — evidence that on-device /
-cost-efficient deployment is viable. The T̂ estimator itself is O(1) per user: the full
-three-cohort exhaustive evaluation (67,298 people × 15 rotations ≈ 1M estimates) runs in
-**< 10 ms** with **~2.5 MB** peak memory, so the scoring layer needs no model or server.
+작은 공개 모델(4B급)이 큰 모델과 핵심 지표에서 대등하다 — 기기 내(on-device)·저비용
+배포 가능성의 근거다. 다만 Qwen3.6-35B-A3B는 MoE 구조라 총 35B 중 실제 활성
+파라미터가 약 3B이므로, "4B가 35B를 이겼다"로 읽어서는 안 된다. 추정량 T̂ 자체는
+사용자당 O(1)로, 3개 집단 전수 평가(67,298명 × 15회전 ≈ 100만 건 추정)가 **10ms 미만**·
+**최대 메모리 약 2.5MB**에 끝나므로 점수 계산 계층은 모델도 서버도 필요 없다.
 
-*κ here measures how well the diary→T̂ pipeline recovers the true severity on the synthetic
-benchmark; it is not directly comparable to the scale-reproduction κ (0.86–0.89) reported
-on real survey data in the thesis.*
+*여기서 κ는 일기→T̂ 파이프라인이 합성 벤치마크에서 실제 중증도를 얼마나 되살리는지를
+재는 값이며, 논문이 실제 설문 데이터에서 보고한 척도 재현 κ(0.86~0.89)와 직접 비교할 수
+없다.*
 
-## Circularity control
+## 순환성 통제
 
-The diary **generation** model and the item **classification** model are kept separate.
-A hand-written **trap set** (60 cases: negation, third-party mention, implicit expression,
-figurative/hyperbolic language, euphemistic q9) is evaluated independently.
+일기 **생성** 모델과 문항 **판별** 모델을 서로 다른 모델로 분리했다. 손으로 만든
+**함정 세트**(60건: 부정문, 제3자 언급, 함축 표현, 비유·과장 표현, 완곡한 q9 표현)를
+별도로 평가한다.
 
-## Reproduce
+## 재현
 
-Classification caches (`data/cache/*.jsonl`) are committed, so the evaluation runs
-**without any API key or endpoint**:
+판별 캐시(`data/cache/*.jsonl`)를 함께 커밋해 두어, **API 키나 엔드포인트 없이** 평가를
+재현할 수 있다:
 
 ```bash
 rye sync
-rye run python src/evaluate.py bench --tag qwen   # per-item discrimination
-rye run python src/evaluate.py e2e   --tag qwen   # 14-day aggregate (κ, sensitivity, …)
-rye run python src/demo.py --persona P31          # end-to-end demo
+rye run python src/evaluate.py bench --tag qwen   # 문항별 판별
+rye run python src/evaluate.py e2e   --tag qwen   # 14일 집계(κ, 민감도 …)
+rye run python src/demo.py --persona P31          # 종단 데모
 ```
 
-To run against **your own** endpoints, copy `.env.example` → `.env` and fill in a
-Modal Managed Inference Endpoint (OpenAI Chat Completions compatible) URL, model id, and
-proxy tokens.
+**직접** 엔드포인트로 돌리려면 `.env.example`을 `.env`로 복사해 Modal Managed Inference
+Endpoint(OpenAI Chat Completions 호환)의 URL·모델 id·프록시 토큰을 채운다.
 
-## Layout
+## 구조
 
 ```
 src/
-  items.py       PHQ-9 item defs, O/X/NA label schema, fixed/random split
-  classifier.py  diary → 9-item O/X/NA (Modal endpoint client, on-disk cache)
-  adaptive.py    adaptive session: skip diary-filled items, ask only NA
-  convert.py     frequency → 0–3 score, T̂ = 9·Σ/5, severity cuts
-  safety.py      q9 always-on risk flag
-  gen_bench.py   NHANES profiles → 14-day symptom schedule → generation specs
-  evaluate.py    traps / bench / e2e evaluation
-  run_eval.py    endpoint warm-up → bench → e2e driver
-  plot_c2.py     result figures
-  demo.py        CLI demo
+  items.py       PHQ-9 문항 정의, O/X/미언급 라벨 스키마, 고정/랜덤 분할
+  classifier.py  일기 → 9문항 O/X/미언급 (Modal 엔드포인트 클라이언트, 디스크 캐시)
+  adaptive.py    적응형 세션: 일기가 채운 문항 생략, 미언급만 질문
+  convert.py     빈도 → 0~3점 환산, T̂ = 9·Σ/5, 중증도 컷
+  safety.py      q9 상시 위험 플래그
+  gen_bench.py   NHANES 프로필 → 14일 증상 스케줄 → 생성 명세
+  evaluate.py    함정 / bench / e2e 평가
+  run_eval.py    엔드포인트 예열 → bench → e2e 드라이버
+  plot_c2.py     결과 그림
+  demo.py        CLI 데모
 data/
-  traps.jsonl        60 hand-written trap cases
-  bench/             synthetic benchmark (personas, specs, diaries)
-  cache/             classification caches (key-free reproduction)
-results/             metrics (JSON) and figures (PNG)
+  traps.jsonl        손으로 만든 함정 60건
+  bench/             합성 벤치마크(가상 사용자, 명세, 일기)
+  cache/             판별 캐시(키 없이 재현)
+results/             지표(JSON)·그림(PNG)
 ```
 
-## Data provenance
+## 데이터 출처
 
-Benchmark personas are derived from **NHANES** item-level responses (U.S. public domain).
-Diaries are **synthetic** (LLM-written from symptom schedules). No real patient data is
-included.
+벤치마크 가상 사용자는 **NHANES** 문항 수준 응답(미국 퍼블릭 도메인)에서 파생했다.
+일기는 **합성**(증상 스케줄로부터 LLM이 작성)이다. 실제 환자 데이터는 포함되지 않는다.
 
-## License
+## 라이선스
 
-MIT (code). See [LICENSE](LICENSE).
+MIT(코드). [LICENSE](LICENSE) 참조.
